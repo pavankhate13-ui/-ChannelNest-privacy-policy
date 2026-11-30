@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - ChannelNest | PVKode Works</title>
+  <meta name="description" content="Official Privacy Policy for ChannelNest Android application by PVKode Works." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --primary: #dc2626;
+      --primary-light: #fee2e2;
+      --border: #e2e8f0;
+      --code-bg: #f1f5f9;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card-bg: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --primary: #ef4444;
+        --primary-light: #450a0a;
+        --border: #334155;
+        --code-bg: #0f172a;
+        --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--text); }
+    .meta { font-size: 0.95rem; color: var(--text-muted); }
+    h2 { font-size: 1.35rem; font-weight: 700; margin-top: 2rem; margin-bottom: 0.75rem; color: var(--text); }
+    p { margin-bottom: 1rem; color: var(--text); }
+    ul { margin: 0 0 1rem 1.5rem; }
+    li { margin-bottom: 0.4rem; }
+    strong { color: var(--text); }
+    code { background: var(--code-bg); padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.9em; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .box {
+      background: var(--code-bg);
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin: 1.5rem 0;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Official Policy</span>
+      <h1>ChannelNest Privacy Policy</h1>
+      <p class="meta"><strong>Version:</strong> 2.0 &bull; <strong>Effective Date:</strong> November 30, 2026 &bull; <strong>Publisher:</strong> PVKode Works</p>
+    </header>
+
+    <div class="box">
+      <strong>Summary:</strong> ChannelNest is built with a <em>privacy-first philosophy</em>. We do not operate external user account databases, do not collect personal profiles, and store your saved YouTube channels, playlists, and tags <strong>100% locally on your device</strong>.
+    </div>
+
+    <section>
+      <h2>1. Introduction & Developer Identity</h2>
+      <p>ChannelNest is developed and published by <strong>PVKode Works</strong>. ChannelNest is an independent utility designed to help users organize personal YouTube channel links, playlists, and video shortcuts. ChannelNest is not affiliated with, endorsed by, sponsored by, or associated with YouTube LLC, Google LLC, or Alphabet Inc.</p>
+    </section>
+
+    <section>
+      <h2>2. Information We Collect</h2>
+      <p>PVKode Works does <strong>not</strong> operate external user servers and does not collect, transmit, store, or sell your personal data on remote databases. All channel collections, categories, custom tags, and watch state indicators are created and maintained solely on your physical Android device.</p>
+    </section>
+
+    <section>
+      <h2>3. Information Stored Locally on Your Device</h2>
+      <p>The following information is stored strictly locally using Android Room Database and DataStore Preferences:</p>
+      <ul>
+        <li>Saved YouTube channel links, playlist links, video URLs, and shorts URLs.</li>
+        <li>Custom collections, category names, emojis, and organization preferences.</li>
+        <li>Favorites status, watch markers, and last-opened timestamps.</li>
+        <li>App settings (Dark/Light theme, language preference, daily digest time, quiet hours, and "Remove Ads" purchase state).</li>
+      </ul>
+      <p>This data never leaves your device unless you explicitly export a JSON backup file using the in-app backup tool.</p>
+    </section>
+
+    <section>
+      <h2>4. Android Permissions Used</h2>
+      <p>ChannelNest requests only essential permissions required for core features:</p>
+      <ul>
+        <li><code>INTERNET</code>: Needed to load YouTube web pages in WebView, fetch public RSS feed updates, retrieve public video thumbnails, and display banner advertisements.</li>
+        <li><code>ACCESS_NETWORK_STATE</code>: Used to verify active network connectivity before attempting web requests.</li>
+        <li><code>POST_NOTIFICATIONS</code> (Android 13+): Used exclusively to deliver optional background alerts when saved channels publish new content.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. YouTube & WebView Content</h2>
+      <p>When you open a saved channel or video link, ChannelNest loads the official YouTube mobile website (<code>https://m.youtube.com</code>) or YouTube IFrame Player. Any interaction with YouTube is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and YouTube Terms of Service.</p>
+    </section>
+
+    <section>
+      <h2>6. Third-Party SDKs & Advertising</h2>
+      <p>ChannelNest integrates standard Google Play developer libraries:</p>
+      <ul>
+        <li><strong>Google Mobile Ads (AdMob):</strong> Displays banner advertisements to support app development. AdMob may process non-personalized or personalized device identifiers in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policies</a>. Users can permanently disable ads via the "Remove Ads" in-app purchase.</li>
+        <li><strong>Google Play In-App Billing:</strong> Processes one-time in-app purchases securely via Google Play. Payment credentials are handled by Google; PVKode Works never receives your financial details.</li>
+        <li><strong>Coil:</strong> Provides local caching of public thumbnail images directly on device storage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Data Retention & Deletion</h2>
+      <p>Because all data is stored on-device, your saved items remain until you delete them within the app, clear app storage in Android System Settings, or uninstall ChannelNest. Uninstalling ChannelNest immediately wipes all locally stored data.</p>
+    </section>
+
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>ChannelNest does not knowingly collect personal information from children under 13 years of age. It is a general-purpose link organizer intended for general audiences.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions or feedback regarding this Privacy Policy, please contact:</p>
+      <p>
+        <strong>Publisher:</strong> PVKode Works<br />
+        <strong>Email:</strong> <a href="mailto:pvkodeworks.contact@gmail.com">pvkodeworks.contact@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 PVKode Works &bull; ChannelNest &bull; All Rights Reserved.
+    </footer>
+  </div>
+</body>
+</html>
